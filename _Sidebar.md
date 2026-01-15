@@ -1,3 +1,7 @@
+**Kennishub**
+
+* [Home](https://github.com/bcortois/linux-at-mechelen/wiki)
+
 **Van Windows naar Linux Mint**
 
 * [Installatie van Linux Mint](https://github.com/bcortois/linux-at-mechelen/wiki/Installatie-van-Linux-Mint)
